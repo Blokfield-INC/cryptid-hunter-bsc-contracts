@@ -1,0 +1,22 @@
+{
+  "name": "cryptid-hunter-bsc-contracts",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy:checkout:testnet": "hardhat run scripts/deploy-checkout.ts --network bscTestnet",
+    "deploy:redeemer:testnet": "hardhat run scripts/deploy-redeemer.ts --network bscTestnet",
+    "deploy:checkout:mainnet": "hardhat run scripts/deploy-checkout.ts --network bsc",
+    "deploy:redeemer:mainnet": "hardhat run scripts/deploy-redeemer.ts --network bsc"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^4.0.6",
+    "@openzeppelin/contracts": "^5.6.1",
+    "@types/node": "^22.13.5",
+    "dotenv": "^16.4.7",
+    "ethers": "^6.16.0",
+    "hardhat": "^3.2.0",
+    "typescript": "^5.8.2"
+  }
+}
