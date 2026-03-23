@@ -13,6 +13,11 @@ BNB Chain intent signals:
 - `PointRedeemer` ([contracts/redeem.sol](contracts/redeem.sol))
 	- Redeems points into an ERC-20 reward token using EIP-712 signed claims.
 
+## BSC Mainnet Deployments
+
+- ProductCheckout (Checkout): https://bscscan.com/address/0xFC5619A9d58c51b536cDdE9729cc908BC00bf6C6
+- PointRedeemer (Redeem): https://bscscan.com/address/0xEbCC2565d9ae3f6DED1a4eb1641Ad83e9FA0776b
+
 ## Setup
 
 1) Install deps:
